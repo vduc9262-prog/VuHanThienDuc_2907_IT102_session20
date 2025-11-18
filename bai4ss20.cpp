@@ -15,8 +15,7 @@ int main() {
 
     printf("=== NHAP THONG TIN 5 SINH VIEN ===\n");
     for(i = 0; i < 5; i++) {
-        ds[i].id = i + 1;   // T? d?ng gán ID t? 1 d?n 5
-
+        ds[i].id = i + 1; 
         printf("\nSinh vien thu %d (ID: %d)\n", i+1, ds[i].id);
         
         printf("Ho ten: ");
@@ -29,7 +28,7 @@ int main() {
         printf("So dien thoai: ");
         scanf("%s", ds[i].phoneNumber);
         
-        getchar();  // Xóa ký t? \n còn l?i sau scanf
+        getchar(); 
     }
 
     printf("\n\n=== DANH SACH SINH VIEN DA NHAP ===\n");
@@ -43,3 +42,4 @@ int main() {
 
     return 0;
 }
+
